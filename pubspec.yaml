@@ -1,0 +1,33 @@
+name: flutter_icon
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'   # yangiroq va mosroq
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1   # eng yangi versiyalardan biri (0.14.4 ham yaxshi)
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icons/img.png"   # <-- PNG bo'lishi shart!
+
+  # Adaptive icon uchun (Android 8+ da chiroyli chiqadi, tavsiya etiladi):
+  adaptive_icon_background: "#FFFFFF"   # oq fon, yoki "#00000000" shaffof
+  adaptive_icon_foreground: "assets/icons/img.png"   # asosiy rasm
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/img.png   # rasmni kodda ishlatish uchun (ixtiyoriy)
